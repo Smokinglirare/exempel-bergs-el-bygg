@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Kontakt &amp; offert — Bergs El &amp; Bygg</title>
+  <meta name="description" content="Begär offert från Bergs El &amp; Bygg. Skicka bilder, beskriv jobbet och få svar inom en arbetsdag.">
+  <link rel="canonical" href="https://hantverkare.torneusstudios.se/kontakt.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#innehall">Hoppa till innehåll</a>
+  <aside class="studio-banner" role="note">
+    <a href="https://torneusstudios.se" rel="noopener noreferrer">Exempelsajt byggd av Torneus Studios – vill du ha en liknande?</a>
+  </aside>
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="logo" href="/">Bergs El &amp; Bygg<span>Stockholm</span></a>
+      <nav class="nav" aria-label="Huvudmeny">
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu">
+          <span class="sr-only">Meny</span><span aria-hidden="true"></span>
+        </button>
+        <ul id="nav-menu" class="nav__list">
+          <li><a href="/">Start</a></li>
+          <li><a href="/tjanster.html">Tjänster</a></li>
+          <li><a href="/referenser.html">Referensjobb</a></li>
+          <li><a href="/om-oss.html">Om oss</a></li>
+          <li><a class="nav__cta" href="/kontakt.html" aria-current="page">Begär offert</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="innehall">
+    <header class="page-hero">
+      <div class="page-hero__inner">
+        <p class="eyebrow" style="color:var(--signal)">Kontakt</p>
+        <h1>Begär offert</h1>
+        <p class="lead">Skicka gärna bilder — ju tydligare underlag, desto skarpare offert.</p>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="contact-layout">
+        <aside class="contact-aside">
+          <h2>Hitta oss</h2>
+          <dl>
+            <div>
+              <dt>Adress</dt>
+              <dd>Hantverkargatan 22<br>112 21 Stockholm</dd>
+            </div>
+            <div>
+              <dt>Telefon</dt>
+              <dd><a href="tel:+4685559810">08-555 98 10</a></dd>
+            </div>
+            <div>
+              <dt>E-post</dt>
+              <dd><a href="mailto:offert@bergselbygg.se">offert@bergselbygg.se</a></dd>
+            </div>
+            <div>
+              <dt>Öppettider</dt>
+              <dd>Mån–fre 07:00–17:00</dd>
+            </div>
+          </dl>
+          <div style="margin-top:1.5rem;padding:1.1rem;background:var(--paper-2);border-left:4px solid var(--signal)">
+            <strong>ROT-avdrag</strong>
+            <p style="margin:0.4rem 0 0;color:var(--muted)">Vi specificerar arbetskostnad separat så du kan nyttja 30&nbsp;% ROT där det gäller.</p>
+          </div>
+        </aside>
+
+        <div>
+          <form class="offer-form" id="offer-form" novalidate>
+            <h2>Offertformulär</h2>
+            <p class="form-note">Demoformulär — inget skickas på riktigt. I en skarp sajt kopplas detta till e-post eller CRM.</p>
+
+            <div class="field">
+              <label for="name">Namn</label>
+              <input id="name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="phone">Telefon</label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" required>
+            </div>
+            <div class="field">
+              <label for="email">E-post</label>
+              <input id="email" name="email" type="email" autocomplete="email" required>
+            </div>
+            <div class="field">
+              <label for="service">Typ av jobb</label>
+              <select id="service" name="service" required>
+                <option value="">Välj…</option>
+                <option value="el">El</option>
+                <option value="badrum">Badrum</option>
+                <option value="renovering">Renovering</option>
+                <option value="annat">Annat / osäker</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="message">Beskriv uppdraget</label>
+              <textarea id="message" name="message" required placeholder="Adress, ungefärlig omfattning, önskad start…"></textarea>
+            </div>
+            <div class="field">
+              <label for="photos">Ladda upp bilder</label>
+              <div class="file-box">
+                <input id="photos" name="photos" type="file" accept="image/*" multiple>
+                <p class="form-note" style="margin:0.55rem 0 0">Upp till 6 bilder. Förhandsvisas lokalt i webbläsaren.</p>
+                <ul class="preview-list" id="photo-preview" aria-live="polite"></ul>
+              </div>
+            </div>
+            <div class="form-actions">
+              <button class="btn btn--signal" type="submit">Skicka offertförfrågan</button>
+              <a class="btn btn--ink" href="tel:+4685559810">Ring oss</a>
+            </div>
+          </form>
+
+          <div class="form-success" id="form-success" tabindex="-1">
+            <strong>Tack — förfrågan sparad lokalt.</strong>
+            <p style="margin:0.4rem 0 0">Detta är en demosajt. Ingen e-post skickades. På en riktig kundsajt skulle du få bekräftelse och vi skulle återkomma med offert.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <p class="logo">Bergs El &amp; Bygg<span>Stockholm</span></p>
+      <p class="site-footer__meta">Exempelsajt · Företag-paket 14&nbsp;900&nbsp;kr · <a href="https://torneusstudios.se">Torneus Studios</a></p>
+    </div>
+  </footer>
+  <a class="call-bar" href="tel:+4685559810">Ring oss · 08-555 98 10</a>
+  <script src="/js/main.js" defer></script>
+</body>
+</html>
